@@ -123,6 +123,5 @@ ALTER TABLE `candidates` ADD FOREIGN KEY (`position_id`) REFERENCES `positions` 
 ```
 
 **3. Entity Relationship Diagram (ERD)**
-Created the ERD for the project:
+Created the [ERD for E-Halal BTECHenyo](https://drive.google.com/u/0/drive-viewer/AKGpihZUUSD_b1YsTpPJIcj6NAZ1Gs6awZHbM9OQLgtRdQVno2NcTgP_gzsGy6thNGJ2lpLlbBZiOssuYk1kZ13Nh8OC0S_-aUFbbQk=s1600-rw-v1). 
 
-![E-Halal BTECHenyo ERD](https://drive.google.com/file/d/1l8qL9Wwm4tj9w_tgFg006nS3KAxkTtzM/view)
