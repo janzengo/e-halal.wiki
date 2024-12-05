@@ -20,7 +20,7 @@ Dependencies Installed:
 7. `dropzone`
 8. `jquery`
 9. `moment`
-10 `pdfmake`
+10. `pdfmake`
 Many other dependencies were installed for UI components, data tables, and charts.
 
 ## **December 5, 2024**
