@@ -2,13 +2,13 @@
 
 ## **December 4, 2024**
 
-### 1. **Installed AdminLTE v3.2.0**
+1. **Installed AdminLTE v3.2.0**
 
 Ran the following command to install AdminLTE and all necessary dependencies:
 
 ```bash
 npm install admin-lte@^3.2.0
-
+```
 Along the installation of the Admin Framework, its dependencies to run were also installed. 
 Dependencies Installed:
 1. `@fortawesome/font-awesome-free`
@@ -24,7 +24,7 @@ Dependencies Installed:
 Many other dependencies were installed for UI components, data tables, and charts.
 
 ## **December 5, 2024**
-### 1. **Database Design**
+1. **Database Design**
 Design and created the follow database tables on MySQL Database (phpmyadmin) for the System:
 
 ```sql
@@ -111,7 +111,7 @@ CREATE TABLE `votes` (
 );
 ```
 
-## **2. Foreign Key Relationships**
+**2. Foreign Key Relationships**
 Added foreign keys between tables to ensure referential integrity:
 ```sql
 ALTER TABLE `candidates` ADD FOREIGN KEY (`partylist_id`) REFERENCES `partylists` (`id`);
@@ -122,6 +122,6 @@ ALTER TABLE `votes` ADD FOREIGN KEY (`position_id`) REFERENCES `positions` (`id`
 ALTER TABLE `candidates` ADD FOREIGN KEY (`position_id`) REFERENCES `positions` (`id`);
 ```
 
-## Entity Relationship Diagram (ERD)
+**3. Entity Relationship Diagram (ERD)**
 Created the ERD for the project:
 ![E-Halal BTECHenyo ERD](https://drive.google.com/u/0/drive-viewer/AKGpihZUUSD_b1YsTpPJIcj6NAZ1Gs6awZHbM9OQLgtRdQVno2NcTgP_gzsGy6thNGJ2lpLlbBZiOssuYk1kZ13Nh8OC0S_-aUFbbQk=s1600-rw-v1)
